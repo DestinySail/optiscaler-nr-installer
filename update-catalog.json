@@ -23,16 +23,16 @@
     "checked_at_ms": 0
   },
   "reframework": {
-    "release_id": 480047460,
-    "tag": "nightly-01471-8dc5fef4b7dd53d30543c7df84d231e776b5e518",
-    "published_at": "2026-12-13T03:11:58Z",
+    "release_id": 480915228,
+    "tag": "nightly-01473-c79beac7c6e7cc9b12c4931006fba33d731a5adf",
+    "published_at": "2026-12-13T23:36:57Z",
     "asset": {
-      "id": 872817096,
+      "id": 876909356,
       "name": "REFramework.zip",
-      "size": 13190432,
-      "sha256": "41ee1eed33e5791789797e3ca3f67620421d7e6897017da2122f517d74c14880",
-      "url": "https://github.com/praydog/REFramework-nightly/releases/download/nightly-01471-8dc5fef4b7dd53d30543c7df84d231e776b5e518/REFramework.zip",
-      "updated_at": "2026-12-13T03:12:00Z"
+      "size": 13190366,
+      "sha256": "622faa2b608afe18f724653e6af9a5017a7b889ffbb8dffc9e8b622a45651b9a",
+      "url": "https://github.com/praydog/REFramework-nightly/releases/download/nightly-01473-c79beac7c6e7cc9b12c4931006fba33d731a5adf/REFramework.zip",
+      "updated_at": "2026-12-13T23:36:59Z"
     },
     "checked_at_ms": 0
   }
